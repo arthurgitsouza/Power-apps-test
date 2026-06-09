@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<manifest>
+  <control
+    namespace="ValePCF"
+    constructor="StatusCard"
+    version="1.0.0"
+    display-name-key="StatusCard"
+    description-key="Card de status visual para ordens de manutenção"
+    control-type="virtual"
+  >
+
+    <property
+      name="statusValue"
+      display-name-key="Status"
+      description-key="Valor do status"
+      of-type="SingleLine.Text"
+      usage="input"
+      required="true"
+    />
+
+    <property
+      name="labelText"
+      display-name-key="Rótulo"
+      description-key="Texto descritivo abaixo do status"
+      of-type="SingleLine.Text"
+      usage="input"
+      required="false"
+    />
+
+    <resources>
+      <code path="index.ts" order="1" />
+    </resources>
+
+  </control>
+</manifest>
